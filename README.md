@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Archana 👋
 
-<!--
-**Archana0-07/Archana0-07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Scientist passionate about data analytics, dashboards, and machine learning.
 
-Here are some ideas to get you started:
+## Skills
+- Power BI
+- SQL
+- Python
+- Excel
+- Machine Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- Netflix Analytics Dashboard
+- Walmart Sales Dashboard
+- Python Data Analysis
+- Instagram Analytics Dashboard
+
+## Currently Learning
+- Advanced SQL
+- Machine Learning
+- Data Visualization
+
+## Connect With Me
+LinkedIn: https://www.linkedin.com/in/archana0706/
